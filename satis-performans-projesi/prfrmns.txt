@@ -1,0 +1,12 @@
+Ahmet Yilmaz 10000.00
+Ali Sahin 15500.00
+Arda Gumus 0.00
+Ayse Demir 7000.00
+Burak Arslan 9000.00
+Can Aydin 11000.00
+Deniz Dogan 5500.00
+Ece Ozturk 2000.00
+Elif Yildiz 7500.00
+Mehmet Kaya 12500.00
+Mert Kilic 14000.00
+Zeynep Celik 4000.00
